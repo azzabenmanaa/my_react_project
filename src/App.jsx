@@ -3,9 +3,19 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
-
+const courseTitle = "React Basics"
 function App() {
   const [count, setCount] = useState(0)
+const studentName = "azza"
+const student = {
+  name: "azza",
+  age: 20,
+  track: "CS"
+}
+
+const sayHello = () => {
+  return `Hello ${studentName}`
+}
 
   return (
     <>
@@ -16,7 +26,19 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Get started</h1>
+          <h1>My First React Component</h1>
+          <p>{studentName}</p>
+          <p>{courseTitle}</p>
+          <p>Welcome to {courseTitle}, {studentName}!</p>
+          <label htmlFor="nameInput">Enter your name:</label>
+          <input id="nameInput" type="text" />
+          <p>{student.name}</p>
+          <p>{student.age}</p>
+          <p>{student.track}</p>
+          <p>{sayHello()}</p>
+
+
+
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
@@ -118,5 +140,7 @@ function App() {
     </>
   )
 }
-
+// I understand JSX variables and components
+// I am still confused about objects in JSX
+// I fixed missing {} errors in JSX
 export default App
